@@ -90,7 +90,7 @@ export default function App() {
             autor: "Ronald Kyrmse",
             capa: "https://m.media-amazon.com/images/I/71+4uDgt8JL._SY466_.jpg"
           },
-           {
+           { h
             _id: "7",
             nome: "Dragon Ball Super Vol. 4",
             autor: "Akira Toriyama",
